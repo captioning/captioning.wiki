@@ -24,7 +24,7 @@ try {
     // add the cues (2 different ways)
     $vtt
         ->addCue("A long time ago,\nin a galaxy far far away", '00:00:01.234', '00:00:02.345')
-        ->addCue(new WebvttCue('00:00:03.456', '00:00:04.567', "It is a period of civil war.");
+        ->addCue(new WebvttCue('00:00:03.456', '00:00:04.567', "It is a period of civil war."));
 
     // build the file content
     $vtt->build();
