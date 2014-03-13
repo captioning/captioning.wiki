@@ -13,7 +13,7 @@ try {
     // optional: add a WebVTT Region
     $region = new WebvttRegion();
     $region->setId('introduction');
-    $region->setWitdh('40%');
+    $region->setWidth('40%');
     $region->setLines(3);
     $region->setRegionAnchor('0%,100%');
     $region->setViewportAnchor('10%,90%');
