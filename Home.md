@@ -1,4 +1,4 @@
-Create a WebVTT file from scratch:
+# Create a WebVTT file from scratch:
 
 ```php
 <?php
