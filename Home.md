@@ -12,12 +12,13 @@ try {
 
     // optional: add a WebVTT Region
     $region = new WebvttRegion();
-    $region->setId('introduction');
-    $region->setWidth('40%');
-    $region->setLines(3);
-    $region->setRegionAnchor('0%,100%');
-    $region->setViewportAnchor('10%,90%');
-    $region->setScroll('up');
+    $region
+        ->setId('introduction')
+        ->setWidth('40%')
+        ->setLines(3)
+        ->setRegionAnchor('0%,100%')
+        ->setViewportAnchor('10%,90%')
+        ->setScroll('up');
 
     $vtt->addRegion($region);
 
