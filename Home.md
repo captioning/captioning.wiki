@@ -36,3 +36,19 @@ try {
     echo "Error: ".$e->getMessage()."\n";
 }
 ```
+
+## Convert a Subrip file (.srt) into a WebVTT file (.vtt):
+
+```php
+<?php
+
+use Captioning\Format\SubripFile;
+use Captioning\Format\WebvttFile;
+
+$srt = new SubripFile('my_subs.srt');
+
+$vtt = $srt->convertTo('webvtt');
+
+$vtt->build();
+$vtt->save('my_subs.vtt');
+```
