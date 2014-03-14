@@ -45,10 +45,10 @@ try {
 use Captioning\Format\SubripFile;
 use Captioning\Format\WebvttFile;
 
-$srt = new SubripFile('my_subs.srt');
-
-$vtt = $srt->convertTo('webvtt');
-
-$vtt->build();
-$vtt->save('my_subs.vtt');
+try {
+    $srt = new SubripFile('my_subs.srt');
+    $srt->convertTo('webvtt')->build()->save('my_subs.vtt');
+} catch(Exeption $e) {
+    echo "Error: ".$e->getMessage()."\n";
+}
 ```
