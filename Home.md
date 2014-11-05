@@ -48,7 +48,7 @@ use Captioning\Format\WebvttFile;
 
 try {
     $srt = new SubripFile('my_subs.srt');
-    $srt->convertTo('webvtt')->build()->save('my_subs.vtt');
+    $srt->convertTo('webvtt')->save('my_subs.vtt');
 } catch(Exeption $e) {
     echo "Error: ".$e->getMessage()."\n";
 }
