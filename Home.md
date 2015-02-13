@@ -33,7 +33,7 @@ try {
     // save the file
     $vtt->save('my_sub.vtt');
 
-} catch(Exeption $e) {
+} catch(Exception $e) {
     echo "Error: ".$e->getMessage()."\n";
 }
 ```
@@ -49,7 +49,7 @@ use Captioning\Format\WebvttFile;
 try {
     $srt = new SubripFile('my_subs.srt');
     $srt->convertTo('webvtt')->save('my_subs.vtt');
-} catch(Exeption $e) {
+} catch(Exception $e) {
     echo "Error: ".$e->getMessage()."\n";
 }
 ```
